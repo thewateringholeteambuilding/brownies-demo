@@ -226,7 +226,6 @@ export default function Home() {
         aria-labelledby="services-heading"
       >
         <div style={{ marginBottom: '3rem' }}>
-          <span className="section-kicker" style={{ marginBottom: '1rem', display: 'block' }}>Popular cuts</span>
           <h2 id="services-heading" style={{ fontSize: 'var(--text-h2)' }}>
             Three tiers. One standard.
           </h2>
@@ -333,7 +332,6 @@ export default function Home() {
         aria-labelledby="about-heading"
       >
         <div>
-          <span className="section-kicker" style={{ marginBottom: '1.5rem', display: 'block' }}>The shop</span>
           <h2 id="about-heading" style={{ fontSize: 'var(--text-h2)', marginBottom: '1.5rem' }}>
             Sit down. Tell us what you want. We handle the rest.
           </h2>
@@ -393,7 +391,6 @@ export default function Home() {
         <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
           <div style={{ marginBottom: '3rem', display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '1rem' }}>
             <div>
-              <span className="section-kicker" style={{ marginBottom: '1rem', display: 'block' }}>Google reviews</span>
               <h2 id="reviews-heading" style={{ fontSize: 'var(--text-h2)', color: 'var(--color-warm-white)' }}>
                 4.7 from 170 reviews.
               </h2>
@@ -464,7 +461,6 @@ export default function Home() {
         aria-labelledby="location-heading"
       >
         <div>
-          <span className="section-kicker" style={{ marginBottom: '1.5rem', display: 'block' }}>Find us</span>
           <h2 id="location-heading" style={{ fontSize: 'var(--text-h2)', marginBottom: '1.5rem' }}>
             4317 Lemmon Ave.
           </h2>
