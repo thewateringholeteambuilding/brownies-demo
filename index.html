@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brownie's Barber Shop | Lemmon Ave, Dallas TX</title>
+    <meta name="description" content="Brownie's Barber Shop on Lemmon Ave in Dallas, TX. Fades, lineups, beard work, hot towel shaves. 4.7 stars from 170 Google reviews. Walk-ins welcome." />
+    <meta name="google-site-verification" content="GOOGLE_SITE_VERIFICATION_PLACEHOLDER" />
+    <meta name="theme-color" content="#1c1917" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://brownies-demo.thewateringhole.dev/" />
+    <meta property="og:title" content="Brownie's Barber Shop | Lemmon Ave, Dallas TX" />
+    <meta property="og:description" content="Fades, lineups, beard work, and hot towel shaves on Lemmon Ave in Dallas. Walk-ins welcome." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1200&q=80" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Brownie's Barber Shop | Lemmon Ave, Dallas TX" />
+    <meta name="twitter:description" content="Fades, lineups, beard work, and hot towel shaves on Lemmon Ave in Dallas." />
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1200&q=80" />
+
+    <!-- Fonts: Archivo (industrial heading) + Inter (clean body) + IBM Plex Mono (accent/mono) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <!-- Schema: LocalBusiness + Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "name": "Brownie's",
+          "description": "Barber shop on Lemmon Ave in Dallas, TX. Fades, lineups, beard work, hot towel shaves.",
+          "url": "https://brownies-demo.thewateringhole.dev",
+          "telephone": "+12145550127",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "4317 Lemmon Ave A",
+            "addressLocality": "Dallas",
+            "addressRegion": "TX",
+            "postalCode": "75219",
+            "addressCountry": "US"
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"],
+              "opens": "09:00",
+              "closes": "19:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "Saturday",
+              "opens": "09:00",
+              "closes": "17:00"
+            }
+          ],
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.7",
+            "reviewCount": "170"
+          },
+          "priceRange": "$$"
+        },
+        {
+          "@type": "Organization",
+          "name": "Brownie's",
+          "url": "https://brownies-demo.thewateringhole.dev",
+          "telephone": "+12145550127",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "4317 Lemmon Ave A",
+            "addressLocality": "Dallas",
+            "addressRegion": "TX",
+            "postalCode": "75219",
+            "addressCountry": "US"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- DEPLOY STEP: replace G-XXXXXXXXXX with real GA4 Measurement ID -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

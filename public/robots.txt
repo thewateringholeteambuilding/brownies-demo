@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brownies-demo.thewateringhole.dev/sitemap.xml
